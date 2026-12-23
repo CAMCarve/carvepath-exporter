@@ -1,5 +1,9 @@
 # Export G-code for Carvepath
 
+> **Deprecated**, with Carvepath. CNC routing for SolidCraft has moved to **Routing**, a specialty
+> tab built into SolidCraft that exports G-code itself, so no plugin is needed. See [Routing's README](https://github.com/CAMCarve/routing#install) to install
+> it. No releases will follow 0.5.0.
+
 This repository holds only the releases of **Export G-code** (`carvepath-exporter`), the
 SolidCraft plugin that writes [Carvepath](https://github.com/CAMCarve/Carvepath)'s toolpaths as
 G-code. Its source, issues and documentation are in
